@@ -1,0 +1,16 @@
+Full Stack Developer & AI Specialist
+
+Focus Areas
+- MERN stack application development
+- AI-driven biometric authentication
+- Dockerized delivery and performance optimization
+
+Featured Work
+- AI Face Authentication SaaS
+- MERN Book Store with Redux state management
+
+Education
+- MCA student with 8.59 CGPA
+- College Topper for BCA
+
+Replace this placeholder with your final PDF resume before deployment.
