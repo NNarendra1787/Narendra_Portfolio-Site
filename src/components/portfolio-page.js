@@ -1794,13 +1794,23 @@ export default function PortfolioPage() {
         </motion.section>
       </main>
 
-      <footer className="border-t border-white/[0.06] py-8">
+      {/* <footer className="border-t border-white/[0.06] py-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8">
           <p>
             Built with Next.js, Tailwind CSS, Framer Motion, and a systems-first
             design language.
           </p>
           <p>Optimized for desktop and mobile presentation.</p>
+        </div>
+      </footer> */}
+
+      <footer className="border-t border-white/[0.06] py-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 text-sm text-slate-500 lg:px-8">
+          <p>© 2026 Narendra J. Narwade.</p>
+
+          <p>Full Stack Developer • AI Specialist</p>
+
+          <p>Built for high-performance systems.</p>
         </div>
       </footer>
 
