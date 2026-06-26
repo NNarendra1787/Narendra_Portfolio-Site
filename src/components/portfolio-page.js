@@ -128,7 +128,7 @@ const projects = [
       "Reserved media slot for a 10-second biometric scan clip that ends in a confident 'Verified' state.",
     ],
     githubHref:
-      "https://github.com/search?q=ai+face+authentication&type=repositories",
+      "https://github.com/NNarendra1787/Face-Reorganization-System.git",
     demoHref: "https://example.com/?project=ai-face-authentication",
     preview: "biometric-video",
     featured: true,
@@ -157,7 +157,7 @@ const projects = [
     impact: "Real-time",
     metricLine: "Automated Presence Logging",
     placeholder: "Interactive Dashboard Screenshot",
-    tech: ["MERN Stack", "Computer Vision", "Flask"],
+    tech: ["Laravel", "Computer Vision", "Flask"],
     highlights: [
       "Automates timestamped attendance capture with a live operational dashboard.",
       "Designed for schools and organizations that need immediate status visibility and clean daily logs.",
@@ -214,8 +214,8 @@ const projects = [
       "Combines product browsing, authentication, cart workflows, and state-heavy interactions.",
       "Highlights predictable Redux orchestration across a complete full-stack storefront flow.",
     ],
-    githubHref: "https://github.com/search?q=mern+book+store&type=repositories",
-    demoHref: "https://example.com/?project=mern-book-store",
+    githubHref: "https://github.com/NNarendra1787/BookStoreClient.git",
+    demoHref: "https://book-store-client-ten.vercel.app/",
     preview: "scrolling-ui",
   },
   {
@@ -234,8 +234,8 @@ const projects = [
       "Balances responsiveness, clean content hierarchy, and a smooth visual rhythm.",
     ],
     githubHref:
-      "https://github.com/search?q=prepbytes+learning+clone&type=repositories",
-    demoHref: "https://example.com/?project=prepbytes-learning-clone",
+      "https://github.com/NNarendra1787/Prepbytes-Demo.git",
+    demoHref: "https://prepbytes-demo.vercel.app/",
     preview: "clean-mockup",
   },
   {
@@ -254,8 +254,8 @@ const projects = [
       "Positions workflow automation as an engineering problem, not just an admin task.",
     ],
     githubHref:
-      "https://github.com/search?q=hubspot+enterprise+integration&type=repositories",
-    demoHref: "https://example.com/?project=hubspot-enterprise-integration",
+      "https://github.com/NNarendra1787/Hub-Spot-F.git",
+    demoHref: "https://hub-spot-f.vercel.app/",
     preview: "data-flow",
   },
   {
@@ -274,8 +274,8 @@ const projects = [
       "Framed to feel like a product system, not a flat portfolio mockup.",
     ],
     githubHref:
-      "https://github.com/search?q=siren+interactive+platform&type=repositories",
-    demoHref: "https://example.com/?project=siren-interactive-platform",
+      "https://github.com/NNarendra1787/React-Project",
+    demoHref: "https://neon-stardust-e7315d.netlify.app/",
     preview: "modern-layout",
   },
 ];
@@ -822,7 +822,8 @@ function LeadBiometricPreview({ project }) {
         {!media?.video && (
           <div className="pointer-events-none absolute inset-x-0 top-0 h-full bg-[linear-gradient(180deg,transparent,rgba(7,10,18,0.18),transparent)] biometric-scan-line" />
         )}
-        <div className="pointer-events-none absolute -left-8 top-8 h-32 w-32 rounded-full bg-cyan-400/12 blur-3xl" />
+        {/* <div className="pointer-events-none absolute -left-8 top-8 h-32 w-32 rounded-full bg-cyan-400/12 blur-3xl" /> */}
+        <div className="pointer-events-none absolute -left-8 top-8 h-28 sm:h-32 w-32 rounded-full bg-cyan-400/12 blur-3xl" />
         <div className="pointer-events-none absolute -right-8 bottom-0 h-40 w-40 rounded-full bg-blue-400/10 blur-3xl" />
 
         <div className="relative z-10">
@@ -842,7 +843,9 @@ function LeadBiometricPreview({ project }) {
             </div>
 
             {/* <div className="relative mt-6 flex min-h-[16rem] items-center justify-center overflow-hidden rounded-[1.3rem] border border-white/[0.08] bg-[radial-gradient(circle_at_center,rgba(95,227,255,0.18),rgba(10,14,23,0.96)_54%)]"> */}
-            <div className="relative mt-6 flex h-[27rem] items-center justify-center overflow-hidden rounded-[1.3rem] border border-white/[0.08] bg-[radial-gradient(circle_at_center,rgba(95,227,255,0.18),rgba(10,14,23,0.96)_54%)]">
+            {/* <div className="relative mt-6 flex h-[27rem] items-center justify-center overflow-hidden rounded-[1.3rem] border border-white/[0.08] bg-[radial-gradient(circle_at_center,rgba(95,227,255,0.18),rgba(10,14,23,0.96)_54%)]"> */}
+            <div className="relative mt-6 flex h-[19rem]
+            sm:h-[22rem] lg:h-[27rem] items-center justify-center overflow-hidden rounded-[1.3rem] border border-white/[0.08] bg-[radial-gradient(circle_at_center,rgba(95,227,255,0.18),rgba(10,14,23,0.96)_54%)]">
               {media?.video ? (
                 <RealProjectVideo
                   src={media.video}
@@ -913,7 +916,13 @@ function PlaceholderPreview({ placeholder, preview, project }) {
         <div className="mt-5 rounded-[1.35rem] border border-white/[0.08] bg-[linear-gradient(180deg,rgba(255,255,255,0.05),rgba(4,8,14,0.62))] p-4">
           <div className="grid gap-3">
             <div className="media-hover-card overflow-hidden rounded-2xl border border-white/[0.08] bg-black/30 p-2">
-              <div className="h-32 overflow-hidden rounded-xl sm:h-36">
+              {/* <div className="h-32 overflow-hidden rounded-xl sm:h-36">
+                <RealProjectImage
+                  src={media.images?.[0]}
+                  alt={`${project.title} main dashboard screenshot`}
+                />
+              </div> */}
+              <div className="h-28 overflow-hidden rounded-xl sm:h-32">
                 <RealProjectImage
                   src={media.images?.[0]}
                   alt={`${project.title} main dashboard screenshot`}
@@ -1049,7 +1058,8 @@ function PlaceholderPreview({ placeholder, preview, project }) {
       {preview === "data-flow" && (
         <div className="mt-5 rounded-[1.35rem] border border-white/[0.08] bg-[linear-gradient(180deg,rgba(255,255,255,0.05),rgba(3,8,16,0.9))] p-4">
           <div className="media-hover-card rounded-2xl border border-white/[0.08] bg-white/[0.04] p-2">
-            <div className="h-52 overflow-hidden rounded-xl bg-black/20">
+            {/* <div className="h-52 overflow-hidden rounded-xl bg-black/20"> */}
+            <div className="h-40 sm:h-52 overflow-hidden rounded-xl bg-black/20">
               <RealProjectImage
                 src={media.images?.[0]}
                 alt={`${project.title} workflow screenshot`}
@@ -1371,8 +1381,10 @@ export default function PortfolioPage() {
       <div className="pointer-events-none absolute left-[-10rem] top-[34rem] h-72 w-72 rounded-full bg-blue-500/10 blur-[140px]" />
 
       <header className="sticky top-0 z-40 border-b border-white/[0.06] bg-[rgba(4,7,13,0.72)] backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <a href="#home" className="flex items-center gap-3">
+        {/* <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8"> */}
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          {/* <a href="#home" className="flex items-center gap-3"> */}
+          <a href="#home" className=" hidden sm:flex items-center gap-3">
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.06] font-display text-sm font-semibold tracking-[0.22em] text-white">
               NK
             </span>
@@ -1458,7 +1470,8 @@ export default function PortfolioPage() {
       <main className="mx-auto flex w-full max-w-7xl flex-col gap-24 px-6 pb-20 pt-8 lg:px-8">
         <section
           id="home"
-          className="grid min-h-[calc(100svh-7rem)] gap-10 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-14"
+          // className="grid min-h-[calc(100svh-7rem)] gap-10 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-14"
+          className="grid gap-10 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-14"
         >
           <motion.div
             className="space-y-8"
@@ -1473,8 +1486,12 @@ export default function PortfolioPage() {
 
             <div className="space-y-6">
               <p className="section-eyebrow">Developer Portfolio</p>
-              <h1
+              {/* <h1
                 className="font-display text-5xl font-semibold tracking-[-0.055em] text-white sm:text-6xl lg:text-7xl"
+                style={{ textWrap: "balance" }}
+              > */}
+              <h1
+                className="font-display text-4xl font-semibold tracking-[-0.055em] text-white sm:text-5xl lg:text-7xl"
                 style={{ textWrap: "balance" }}
               >
                 Full Stack Developer{" "}
@@ -1805,7 +1822,8 @@ export default function PortfolioPage() {
       </footer> */}
 
       <footer className="border-t border-white/[0.06] py-8">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 text-sm text-slate-500 lg:px-8">
+        {/* <div className="mx-auto flex max-w-7xl items-center justify-between px-6 text-sm text-slate-500 lg:px-8"> */}
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 text-center text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between px-6 lg:px-8">
           <p>© 2026 Narendra J. Narwade.</p>
 
           <p>Full Stack Developer • AI Specialist</p>
